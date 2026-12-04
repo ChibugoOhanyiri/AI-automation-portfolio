@@ -47,6 +47,14 @@ the logic behind it, the edge cases, and the operational outcome.
 
 ---
 
+## Featured: Solar Operations Automation ⭐
+
+**[→ Read the case study](https://github.com/ChibugoOhanyiri/solar-operations-automation)**
+
+25+ n8n workflows and AI systems I built and run in production for a commercial solar and battery company in Australia, covering sales, project delivery, finance and admin. A living case study, updated as new workflows go live.
+
+---
+
 ## Featured: Permit Navigator ⭐
 
 **[→ Try the live demo](https://permit-navigator-five.vercel.app)** · **[→ Open the repo](https://github.com/ChibugoOhanyiri/permit-navigator)**
@@ -71,6 +79,7 @@ and setup instructions where applicable.
 | Structured Enquiry Booking Bot | n8n, Telegram | Service Business |
 | Human-in-the-Loop ATS | n8n, Google Sheets | Recruitment |
 | Smart Event Registration System | Zapier, Airtable, Slack | Events |
+| [Solar Operations Automation](https://github.com/ChibugoOhanyiri/solar-operations-automation) (own repo) | n8n, HubSpot, monday.com, Xero, Claude | Solar / Energy |
 | [AI Vision Inspection of Drone Imagery](drone-solar-panel-inspection/) | Claude (vision), prompt design | Solar / Energy |
 | [Permit Navigator](https://github.com/ChibugoOhanyiri/permit-navigator) (own repo) | React, TypeScript, Claude API, Vercel | Global HR / Mobility |
 
