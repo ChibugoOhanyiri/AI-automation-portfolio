@@ -71,7 +71,7 @@ Then a summary: panels assessed, panels flagged for replacement, panels flagged 
 - **The order of the steps is there for accuracy, not cost.** Making the model count and map the grid first stops it miscounting and inventing panels. The structure was built so it wouldn't hallucinate or count wrongly, not to cut token use.
 - **Confidence is a filter.** Uncertain calls at the blurry edges of a frame go to a second look instead of triggering a replacement order.
 - **RGB and thermal stay separate.** A hotspot in a thermal (infrared) image is a bright cell on a cool background. In an RGB photo it's a burn mark or discolouration. Mixing the two rules creates noise, so thermal imagery gets its own variant.
-- **Tested with the person who uses it.** The COO ran the first version on real imagery and said it needed more guidance. That feedback went straight back into the instructions.
+  
 
 ## 📈 Impact
 
@@ -85,6 +85,3 @@ Then a summary: panels assessed, panels flagged for replacement, panels flagged 
 - **Location needs georeferencing.** "Row 3, column 4" only means something inside one photo. Using the drone's GPS metadata, or stitching frames into an orthomosaic (one map-accurate image), would give each flagged panel real coordinates and remove double counting between frames.
 - **Accuracy needs ground truth.** To measure how often the model is right, label a sample of panels checked on the roof and measure precision and recall.
 
-## 🧰 Tools
-
-Claude (vision), structured prompt design, drone RGB imagery. Next iteration: YOLO / Roboflow, OpenCV, orthomosaic georeferencing.
