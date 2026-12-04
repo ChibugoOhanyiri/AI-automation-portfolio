@@ -71,6 +71,7 @@ and setup instructions where applicable.
 | Structured Enquiry Booking Bot | n8n, Telegram | Service Business |
 | Human-in-the-Loop ATS | n8n, Google Sheets | Recruitment |
 | Smart Event Registration System | Zapier, Airtable, Slack | Events |
+| [AI Vision Inspection of Drone Imagery](drone-solar-panel-inspection/) | Claude (vision), prompt design | Solar / Energy |
 | [Permit Navigator](https://github.com/ChibugoOhanyiri/permit-navigator) (own repo) | React, TypeScript, Claude API, Vercel | Global HR / Mobility |
 
 ---
