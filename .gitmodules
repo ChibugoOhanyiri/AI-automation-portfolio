@@ -1,0 +1,3 @@
+[submodule "solar-operations-automation"]
+	path = solar-operations-automation
+	url = https://github.com/ChibugoOhanyiri/solar-operations-automation.git
